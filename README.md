@@ -2,7 +2,7 @@
 
 # Ahmed Ishtiaque Zarir
 
-**Software Engineer | Secure Systems | Applied AI**
+**Software Engineer / Secure Systems / Applied AI**
 
 Building practical software, developer tools, and security-minded AI systems.
 
