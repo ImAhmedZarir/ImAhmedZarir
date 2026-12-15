@@ -2,15 +2,13 @@
 
 # Ahmed Ishtiaque Zarir
 
-**Software Engineer ? Secure Systems ? Applied AI**
+**Software Engineer | Secure Systems | Applied AI**
 
 Building practical software, developer tools, and security-minded AI systems.
 
 <a href="https://www.ahmedzarir.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:hello@ahmedzarir.dev"><img src="https://img.shields.io/badge/Email-hello%40ahmedzarir.dev-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email hello@ahmedzarir.dev" /></a>
 <a href="https://github.com/ImAhmedZarir"><img src="https://img.shields.io/badge/GitHub-ImAhmedZarir-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-
-Bangladesh
 
 </div>
 
