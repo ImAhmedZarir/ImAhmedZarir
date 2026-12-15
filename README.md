@@ -9,9 +9,10 @@
 
 <p align="center">
   <a href="https://www.ahmedzarir.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Visit portfolio" /></a>
-  <a href="https://t.me/Im_AhmedZarir"><img src="https://img.shields.io/badge/Telegram-%40Im_AhmedZarir-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @Im_AhmedZarir" /></a>
-  <a href="https://wa.me/8801844755926"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="Message on WhatsApp" /></a>
-  <a href="https://www.facebook.com/Im_AhmedZarir/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Connect on Facebook" /></a>
+  <a href="https://t.me/imahmedzarir"><img src="https://img.shields.io/badge/Telegram-%40imahmedzarir-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram @imahmedzarir" /></a>
+  <a href="https://wa.me/imahmedzarir"><img src="https://img.shields.io/badge/WhatsApp-imahmedzarir-25D366?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=white" alt="WhatsApp imahmedzarir" /></a>
+  <a href="https://x.com/imahmedzarir"><img src="https://img.shields.io/badge/X-%40imahmedzarir-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X @imahmedzarir" /></a>
+  <a href="https://www.linkedin.com/in/imahmedzarir/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn imahmedzarir" /></a>
   <a href="mailto:hello@ahmedzarir.dev"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email hello@ahmedzarir.dev" /></a>
   <a href="https://github.com/ImAhmedZarir"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow on GitHub" /></a>
 </p>
