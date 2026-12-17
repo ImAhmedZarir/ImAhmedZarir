@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/ImAhmedZarir.png?size=180" width="144" alt="Ahmed Ishtiaque Zarir's GitHub avatar" />
+  <img src="https://i.postimg.cc/DZY4n1L0/699214997-122174200070935651-9215628350220577544-n.jpg?size=180" width="144" alt="Ahmed Ishtiaque Zarir's GitHub avatar" />
 </p>
 
 <h1 align="center">Ahmed Ishtiaque Zarir</h1>
